@@ -1,3 +1,2 @@
 # college-projects
 
-print("dd")
